@@ -1,6 +1,5 @@
 The OBIS Data Quality Control Project Team (QCPT) has mapped the checks performed in [obis-qc](https://github.com/iobis/obis-qc) to the [Core Tests and Assertions](https://github.com/tdwg/bdq/projects/2) developed by [TDWG Biodiversity Data Quality (BDQ) Task Group 2](https://www.tdwg.org/community/bdq/tg-2/). This page serves to record all the decisions made during the course of this project team for the tests and parameters. All parameters and checks mentioned in this page is a snapshot on 2023-09-14. 
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 obis-qc_github_issue | obis-qc_information_elements | obis-qc_description | obis-qc_flag | bdq_test_label | bdq_github_issue | bdq_param | obis-qc_param | bdq_source_authority | obis-qc_source_authority
 -- | -- | -- | -- | -- | -- | -- | -- | -- | --
